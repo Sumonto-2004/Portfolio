@@ -1,1 +1,281 @@
+#  html code
+..
+...
+....
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sumonto Biswas</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div class="text">
+        <h1>Hello, I'm Sumonto Biswas</h1>
+        <p>Dedicated BSc student in Materials Science and Engineering at BUET, focused on innovative materials research and sustainable energy solutions.</p>
+      </div>
+      <img src="images/profile.jpg" alt="Profile Picture" class="profile-pic circular" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#publications-pdf">Publications</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>Explore my academic journey and works below.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="margin-bottom: 20px;">I am a devoted student of BSc in Materials Science and Engineering at BUET, driven by a passion for exploring the properties and applications of materials to solve real-life problems. My academic foundation is rooted in materials characterisation, nanotechnology, and green material development—fields that inspire my vision for sustainable and energy-saving technologies.</p>
+        <p style="margin-bottom: 20px;">Throughout my journey, I have taken part in diverse research projects, from developing sodium batteries to studying advanced composite materials. These experiences sharpened my analytical skills and deepened my commitment to innovative problem-solving. I am well-versed in MATLAB, SolidWorks, and modern material characterisation techniques, equipping me to contribute meaningfully to state-of-the-art research and development.</p>
+        <p style="margin-bottom: 20px;">My story began in Kalukhali, Rajbari, before my parents moved to Dhaka for work. As a child at Savar Golden School—a modest kindergarten in Akrain Bazar—I was its only student and earned my first scholarship, a small yet significant milestone. Life took me to Rajendrapur, where my father, an engineer at BRAC, served at BRAC CDM. I completed my SSC at Rajendrapur Cantonment Public School & College, a place of treasured memories, before joining Notre Dame College. Those two years transformed me, pushing me to compete with the best and ultimately earning me the opportunity to study at BUET.</p>
+        <p>Since the beginning, I have been an eager learner, an optimist who dreams of the best in myself. Beyond technical expertise, I value pedagogical content knowledge—wisdom that goes beyond the subject itself. My ambition is not only to excel professionally but also to grow as a compassionate human being, contributing to the success of others and working toward a world where everyone can live together in harmony.</p>
+    </section>
+
+    <section class="education">
+       <h2>Education</h2>
+  <div class="edu-item">
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/da/BUET_LOGO.svg/800px-BUET_LOGO.svg.png" alt="College Logo" class="edu-logo">
+    <div class="edu-text">
+      <h4>B.Sc. in Materials and Metallurgical Engineering, 2023–Present</h4>
+      <a href="https://www.buet.ac.bd/web/#/" target="_blank" class="achievement-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtXffLaZXPF3ZFzDxnIUuDsDJN-N3IIktWOhKfWxzicZW6fYPv-LURT97QhAYDnU32rhA&usqp=CAU" alt="BUET Campus" class="edu-campus">
+      <p>Bangladesh University of Engineering and Technology (BUET)</p></a>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <img src="https://img.freepik.com/premium-vector/notre-dame-college-dhaka-logo_619630-338.jpg" alt="College Logo" class="edu-logo">
+    <div class="edu-text">
+      <h4>Higher Secondary Certificate (HSC), 2021-2023</h4>
+      <a href="https://www.ndc.edu.bd/" target="_blank" class="achievement-item">
+      <img src="https://www.ndc.edu.bd/storage/app/uploads/public/63d/b57/b62/thumb_689_1662_710_0_0_crop.jpg" alt="XYZ Campus" class="edu-campus">
+      <p>Notre Dame College</p></a>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <img src="https://upload.wikimedia.org/wikipedia/bn/8/88/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%A8%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F_%E0%A6%AA%E0%A6%BE%E0%A6%AC%E0%A6%B2%E0%A6%BF%E0%A6%95_%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2_%E0%A6%93_%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.png" alt="College Logo" class="edu-logo">
+    <div class="edu-text">
+      <h4>Secondary School Certificate (SSC), 2012-2021</h4>
+      <a href="https://www.rcpsc.edu.bd/" target="_blank" class="achievement-item">
+      <img src="https://i.ytimg.com/vi/pTB-77yE1r0/maxresdefault.jpg" alt="ABC Campus" class="edu-campus">
+      <p>Rajendrapur Cantonment Public School & College</p></a>
+    </div>
+  </div>
+</section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <h3>Peer Reviewer</h3>
+      <p>Asian Research Journal (Apr 2025 - Present)</p>
+      <h3>Question Solver</h3>
+      <p>Ronon (Dec 2024 - Present)</p>
+      <h3>Examiner</h3>
+      <p>Udvash (Nov 2024 - Jan 2025)</p>
+    </section>
+
+   <section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">
+      <i class="fa-solid fa-cube"></i>
+      <p>SolidWorks</p>
+    </div>
+    <div class="skill">
+      <i class="fa-solid fa-square-root-variable"></i>
+      <p>MATLAB</p>
+    </div>
+    <div class="skill">
+      <i class="fa-brands fa-python"></i>
+      <p>Python</p>
+    </div>
+    <div class="skill">
+      <i class="fa-solid fa-chart-line"></i>
+      <p>Data Analysis</p>
+    </div>
+    <div class="skill">
+      <i class="fa-solid fa-pen-nib"></i>
+      <p>Technical Writing</p>
+    </div>
+  </div>
+</section>
+
+    <section id="projects">
+  <h2>Projects</h2>
+
+  <!-- Project 1 -->
+  <div class="project-item">
+    <div class="project-image">
+      <img src="images/Screenshot 2025-08-05 134938.png" alt="project_01">
+    </div>
+    <div class="project-content">
+      <h3>3D Robotic Arm</h3>
+      <h4>SolidWorks Project</h4>
+      <p>This project features a 3D model of a robotic arm designed using SolidWorks. The design simulates a multi-joint robotic manipulator, similar to those used in manufacturing and automation industries. It is ideal for educational demonstrations, simulation tasks, and can serve as a foundation for further development in robotics.</p>
+      <p>Features</p> 
+      <ul>
+        <li>Fully articulated robotic arm with multiple degrees of freedom</li>
+        <li>Modeled and assembled using SolidWorks 2021</li>
+        <li>Designed with motion simulation capabilities</li>
+        <li>Modular components for easy modification and scalability</li>
+        <li>Custom end-effector attachment (can be replaced with tools such as grippers, pens, etc.)</li>
+      </ul>
+      <a href="https://github.com/Sumonto-2004/Robotic-Arm" target="_blank" class="project-link">View on GitHub</a>
+    </div>
+  </div>
+
+      <!-- Project 2 -->
+  <div class="project-item">
+    <div class="project-image">
+      <img src="images/Screenshot 2025-08-05 135603.png" alt="Crazy-CTG Apk Project">
+    </div>
+    <div class="project-content">
+      <h3>Crazy-CTG APK</h3>
+      <h4>Android TV FTP Access App</h4>
+      <p>I have created an Android TV APK file to access the FTP server 'CrazyCTG' on Android TV. It works with a specific DNS server. Download 'app-debug.apk' on your Android platform to enjoy movies and shows.</p>
+      <a href="https://github.com/Sumonto-2004/CrazyCTG" target="_blank" class="project-link">View on GitHub</a>
+      </div>
+  </div>
+
+</section>
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <div class="achievement-list">
+        <a href="images/Jahangirnagar research prize.jpg" target="_blank" class="achievement-item">
+          <img src="images/Jahangirnagar research prize.jpg" alt="JU research summit 2025 " />
+          <p>JURS Research Summit 2025</p>
+        </a>
+        <a href="images/Peer review.jpg" target="_blank" class="achievement-item">
+          <img src="images/Cennovation.jpg" alt="Best Research Award" />
+          <p>Certificate of Excellence in Reviewing</p>
+        </a>
+        <a href="images/award2.jpg" target="_blank" class="achievement-item">
+          <img src="images/3 mt.jpg" alt="Academic Excellence" />
+          <p>3 Minute Thesis Presentation</p>
+        </a>
+        <a href="images/award3.jpg" target="_blank" class="achievement-item">
+          <img src="images/poster.jpg" alt="Community Service Recognition" />
+          <p>Poster Presentation in CUET</p>
+        </a>
+        <a href="images/award4.jpg" target="_blank" class="achievement-item">
+          <img src="images/award4.jpg" alt="Innovation in Materials Science" />
+          <p>Innovation in Materials Science</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+<section id="certificates" class="fade-in">
+  <div class="container">
+    <h2>Certificates</h2>
+    <div class="certificate-list">
+      <a href="certificates/certificate1.pdf" target="_blank" class="certificate-item">
+        <img src="images/certificate1.jpg" alt="Certificate 1">
+      </a>
+      <a href="certificates/certificate2.pdf" target="_blank" class="certificate-item">
+        <img src="images/certificate2.jpg" alt="Certificate 2">
+      </a>
+      <a href="certificates/certificate3.pdf" target="_blank" class="certificate-item">
+        <img src="images/certificate3.jpg" alt="Certificate 3">
+      </a>
+      <a href="certificates/certificate4.pdf" target="_blank" class="certificate-item">
+        <img src="images/certificate4.jpg" alt="Certificate 4">
+      </a>
+    </div>
+  </div>
+</section>
+
+    <section class="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery-container">
+    <img src="images/Trio photo at JnU.jpg" alt="Gallery Image 1">
+    <img src="images/gallery2.jpg" alt="Gallery Image 2">
+    <img src="images/gallery3.jpg" alt="Gallery Image 3">
+    <!-- Add more images here in future -->
+  </div>
+</section>
+
+
+    <section class="research-section">
+  <h2>Research Publications</h2>
+
+  <div class="research-item">
+    <a href="https://www.researchgate.net/publication/XXXXXX" target="_blank">
+      <img src="researchgate-logo.png" alt="ResearchGate" class="research-logo">
+      <div class="research-info">
+        <h3 class="research-title">Title of Your Research Article</h3>
+        <p class="research-desc">Short description of the research — methods, results, or focus area.</p>
+      </div>
+    </a>
+  </div>
+
+  <div class="research-item">
+    <a href="https://www.researchgate.net/publication/YYYYYY" target="_blank">
+      <img src="firstpage-preview.jpg" alt="First Page Preview" class="research-logo">
+      <div class="research-info">
+        <h3 class="research-title">Another Research Article</h3>
+        <p class="research-desc">Brief note on the paper’s significance or application.</p>
+      </div>
+    </a>
+  </div>
+</section>
+    
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <div class="resume-download">
+        <a href="pdfs/Sumonto_Biswas_Resume.pdf" target="_blank" download>Download Resume (PDF)</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:sumontobiswas09@gmail.com">sumontobiswas09@gmail.com</a></p>
+      <p>Phone: +8801407946372</p>
+      <p>Location: Dhaka, Bangladesh</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/share/197oS8hezG/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a>
+        <a href="https://wa.link/j0i3zn" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp-square"></i></a>
+        <a href="https://www.linkedin.com/in/sumontobiswas?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/youhttps://x.com/BiswasSumonto09?t=tDgdPqKd-Zwa-kUivkACwg&s=09rprofile" target="_blank" aria-label="X"><i class="fab fa-twitter-square"></i></a>
+      </div>
+     
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Sumonto Biswas</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+.........
+............
+.................
+.......................
+#....................................... CSS ............................................#
